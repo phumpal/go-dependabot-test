@@ -1,0 +1,12 @@
+version: 2
+updates:
+  - package-ecosystem: "gomod"
+    directory: "/"
+    schedule:
+      interval: "daily"
+      time: "19:00"
+    ignore:
+      - dependency-name: "go"
+        versions: [">= 1.24"]
+      - dependency-name: "golang.org/toolchain"
+        versions: [">= 1.24"]
